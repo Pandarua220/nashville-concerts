@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:G5viZ_KL9Hgzz@nashville-concerts
-DTSTAMP:20261031T000000Z
-DTSTART:20261218T013000Z
-DTEND:20261218T043000Z
-SUMMARY:107.5 The River's Jingle Ball Presented by Capital One
-LOCATION:Bridgestone Arena\, Nashville\, TN
-URL:https://www.ticketmaster.com/1075-the-rivers-jingle-ball-presented-nash
- ville-tennessee-12-17-2026/event/1B006537D7F35E38
-DESCRIPTION:关注：OneRepublic\n购票：https://www.ticketmaster.com/107
- 5-the-rivers-jingle-ball-presented-nashville-tennessee-12-17-2026/event/1B
- 006537D7F35E38
-END:VEVENT
-BEGIN:VEVENT
 UID:G5viZ_9eltmsK@nashville-concerts
 DTSTAMP:20261116T000000Z
 DTSTART:20270411T170000Z
